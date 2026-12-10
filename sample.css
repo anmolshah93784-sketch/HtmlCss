@@ -70,6 +70,9 @@ b{
     text-align: center;
     padding-top: 200px;
     padding-bottom: 0;
+    /* using transition + transform */
+    transition: transform 0.3s ease , box-shadow 0.3s ease;
+    cursor: pointer;
 }
 #B5{
     height: 200px;
@@ -121,4 +124,10 @@ footer{
     body{
         background-color: #8B0000;
     }
+}
+
+/* using transition & transform */
+#B1:hover, #B2:hover, #B3:hover, #B4:hover {
+    transform: translateY(-10px) scale(1.05);         /* stand up! (-Y) */
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.6);
 }
